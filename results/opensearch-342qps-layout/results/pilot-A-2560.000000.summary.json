@@ -1,0 +1,93 @@
+{
+  "n": 153716,
+  "successful": 148413,
+  "offered_qps": 2561.9333333333334,
+  "completed_qps": 2472.766666666667,
+  "errors": 5303,
+  "error_fraction": 0.03449868588826147,
+  "all_p99_censored": true,
+  "all_p99_ms": null,
+  "p50_ms": 43.82966899993335,
+  "p95_ms": 52.87860499993258,
+  "p99_ms": 65.11461399986729,
+  "service_p99_ms": 64.91425800004436,
+  "dispatch_p99_ms": 0.8934229999795207,
+  "objective_misses": 133098,
+  "recall": 0.9858314298612656,
+  "client_limited": true,
+  "backlog_10s": [
+    118,
+    125,
+    48,
+    123,
+    111,
+    47
+  ],
+  "backlog_growth": false,
+  "passed": false,
+  "rate": 2560.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 146031,
+    "successful": 140981,
+    "offered_qps": 2433.85,
+    "completed_qps": 2348.9333333333334,
+    "errors": 5050,
+    "error_fraction": 0.03458169840650273,
+    "all_p99_censored": true,
+    "all_p99_ms": null,
+    "p50_ms": 43.83033700014494,
+    "p95_ms": 52.8814770000281,
+    "p99_ms": 65.03582999994251,
+    "service_p99_ms": 64.84023900020475,
+    "dispatch_p99_ms": 0.8933059998526005,
+    "objective_misses": 126469,
+    "recall": 0.985814400522056,
+    "client_limited": true,
+    "backlog_10s": [
+      108,
+      120,
+      46,
+      114,
+      107,
+      45
+    ],
+    "backlog_growth": false,
+    "passed": false
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 0.8076111930895526,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.7996691711777885,
+  "arm": "A",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

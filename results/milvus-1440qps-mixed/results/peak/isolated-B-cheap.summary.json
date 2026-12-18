@@ -1,0 +1,32 @@
+{
+  "label": "isolated-B-cheap",
+  "collection": "article_search_node_split",
+  "arm": "B",
+  "ef": 67,
+  "n": 1000,
+  "successful": 1000,
+  "errors": 0,
+  "p50_ms": 4.34614900041197,
+  "p95_ms": 4.838750999624608,
+  "p99_ms": 5.050626999945962,
+  "recall": 0.9862000000000001,
+  "worker_cpu_ms_per_success": 3.7200000000002547,
+  "vector_latency_mean_ms": 0.40245706393775604,
+  "reduce_latency_mean_ms": 0.24429320679347427,
+  "workers": {
+    "worker-a": {
+      "cpu_seconds": 2.0399999999999636,
+      "segment_searches": 1001.0,
+      "vector_latency_mean_ms": 0.42788060240077225,
+      "reduce_latency_mean_ms": 0.2717932067934417,
+      "resident_bytes": 750632960.0
+    },
+    "worker-b": {
+      "cpu_seconds": 1.680000000000291,
+      "segment_searches": 1001.0,
+      "vector_latency_mean_ms": 0.37703352547473984,
+      "reduce_latency_mean_ms": 0.21679320679350683,
+      "resident_bytes": 738410496.0
+    }
+  }
+}

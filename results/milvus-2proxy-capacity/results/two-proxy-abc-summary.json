@@ -1,0 +1,31 @@
+{
+  "C": {
+    "arm": "C",
+    "ef": 95,
+    "last_pass": 4000,
+    "first_fail": 4100,
+    "confirm_passed": true,
+    "confirm_p50_ms": 7.074303000081272,
+    "confirm_p99_ms": 25.692789000004268,
+    "confirm_component_cores": {
+      "worker-a": 1.742813051722519,
+      "worker-b": 1.743636103931124,
+      "proxy-a": 1.2274280468462522,
+      "proxy-b": 1.2276338098984039,
+      "streaming-a": 0.9290201804636568,
+      "streaming-b": 0.9692982979222973
+    }
+  },
+  "A": {
+    "arm": "A",
+    "ef": 95,
+    "last_pass": 1800,
+    "first_fail": 1900
+  },
+  "B": {
+    "arm": "B",
+    "ef": 67,
+    "last_pass": 1900,
+    "first_fail": 2000
+  }
+}

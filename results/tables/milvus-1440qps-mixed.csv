@@ -1,0 +1,4 @@
+engine,arm,offered_qps,blocks,cheap_ef,expensive_ef,cheap_only_p99_ms,mixed_cheap95_p99_ms,slowdown_ratio,expensive_p99_ms,worker_cpu_cheap_ms,worker_cpu_mixed_ms,cheap_recall,expensive_recall,passed_cheap_blocks,passed_mixed_blocks,total_errors
+milvus,A,1440,3,95,1520,19.55,25.65,1.28,30.08,1.13,1.24,0.98519,0.99943,3,3,0
+milvus,B,1440,3,67,1072,20.17,22.65,1.12,25.87,1.99,2.19,0.98646,0.99938,3,3,0
+milvus,C,1440,3,95,1520,9.1,10.42,1.17,14.97,1.24,1.44,0.98519,0.99943,3,3,0

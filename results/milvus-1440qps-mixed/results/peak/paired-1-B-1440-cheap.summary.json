@@ -1,0 +1,166 @@
+{
+  "n": 431575,
+  "successful": 431575,
+  "offered_qps": 1438.5833333333333,
+  "completed_qps": 1438.5466666666666,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 20.08944400040491,
+  "p50_ms": 3.9909679999254877,
+  "p95_ms": 10.752140999102267,
+  "p99_ms": 20.08944400040491,
+  "service_p99_ms": 19.82816800045839,
+  "dispatch_p99_ms": 0.9028519998537377,
+  "objective_misses": 1193,
+  "recall": 0.9864732665237792,
+  "client_limited": false,
+  "backlog_10s": [
+    18,
+    8,
+    3,
+    24,
+    4,
+    5,
+    7,
+    10,
+    2,
+    8,
+    3,
+    5,
+    10,
+    4,
+    2,
+    4,
+    5,
+    6,
+    4,
+    2,
+    15,
+    13,
+    4,
+    8,
+    13,
+    5,
+    10,
+    1,
+    6,
+    11
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "worker_cpu_ms_per_success": 1.9945084863581086,
+  "collection": "article_search_node_split",
+  "arm": "B",
+  "rate": 1440,
+  "seconds": 300,
+  "seed": 1002,
+  "mode": "cheap",
+  "objective_ms": 28,
+  "generator_max_inflight": 512,
+  "driver": "native-go-grpc",
+  "conns": 8,
+  "metrics_polling": "start-end-only",
+  "efforts": {
+    "cheap": 67,
+    "expensive": 1072
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 409997,
+    "successful": 409997,
+    "offered_qps": 1366.6566666666668,
+    "completed_qps": 1366.62,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 20.093458999326685,
+    "p50_ms": 3.9911309995659394,
+    "p95_ms": 10.74757700007467,
+    "p99_ms": 20.093458999326685,
+    "service_p99_ms": 19.8342470011994,
+    "dispatch_p99_ms": 0.903125999684562,
+    "objective_misses": 1142,
+    "recall": 0.9864481935233673,
+    "client_limited": false,
+    "backlog_10s": [
+      15,
+      8,
+      3,
+      23,
+      4,
+      5,
+      7,
+      9,
+      1,
+      7,
+      3,
+      5,
+      10,
+      4,
+      1,
+      4,
+      4,
+      6,
+      3,
+      2,
+      15,
+      12,
+      4,
+      8,
+      13,
+      5,
+      9,
+      1,
+      4,
+      11
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "vector_latency_mean_ms": 0.49340242307029475,
+  "reduce_latency_mean_ms": 0.1713390718821469,
+  "worker_diagnostics": {
+    "worker-a": {
+      "cpu_seconds": 438.3699999999999,
+      "segment_searches": 385179.0,
+      "vector_latency_mean_ms": 0.5110054552144432,
+      "reduce_latency_mean_ms": 0.17652975110254474,
+      "resident_bytes": 747274240.0
+    },
+    "worker-b": {
+      "cpu_seconds": 422.41000000000076,
+      "segment_searches": 392718.0,
+      "vector_latency_mean_ms": 0.47613731600046116,
+      "reduce_latency_mean_ms": 0.16624803803232688,
+      "resident_bytes": 747368448.0
+    }
+  },
+  "placement_after": {
+    "groups": [
+      [
+        5,
+        6
+      ]
+    ],
+    "segments": {
+      "471132858201494267": {
+        "rows": 500000,
+        "nodes": [
+          5
+        ]
+      },
+      "471132858200593978": {
+        "rows": 500000,
+        "nodes": [
+          6
+        ]
+      }
+    },
+    "rows_by_node": {
+      "5": 500000,
+      "6": 500000
+    }
+  }
+}

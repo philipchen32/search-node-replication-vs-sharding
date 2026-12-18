@@ -1,0 +1,118 @@
+{
+  "n": 120052,
+  "successful": 120052,
+  "offered_qps": 2000.8666666666666,
+  "completed_qps": 2000.6166666666666,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 29.968757999085938,
+  "p50_ms": 6.059125998945092,
+  "p95_ms": 18.950429999677,
+  "p99_ms": 29.968757999085938,
+  "service_p99_ms": 29.728423000051407,
+  "dispatch_p99_ms": 0.8925300007831538,
+  "objective_misses": 1594,
+  "recall": 0.9864783593776031,
+  "client_limited": false,
+  "backlog_10s": [
+    14,
+    5,
+    11,
+    25,
+    43,
+    15
+  ],
+  "backlog_growth": false,
+  "passed": false,
+  "worker_cpu_ms_per_success": 1.7551560990237491,
+  "collection": "article_search_node_split",
+  "arm": "B",
+  "rate": 2000,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28,
+  "generator_max_inflight": 512,
+  "driver": "native-go-grpc",
+  "conns": 8,
+  "metrics_polling": "start-end-only",
+  "efforts": {
+    "cheap": 67,
+    "expensive": 1072
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 114050,
+    "successful": 114050,
+    "offered_qps": 1900.8333333333333,
+    "completed_qps": 1900.6,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 29.968757999085938,
+    "p50_ms": 6.059500001356355,
+    "p95_ms": 18.958324000777793,
+    "p99_ms": 29.968757999085938,
+    "service_p99_ms": 29.743950999545632,
+    "dispatch_p99_ms": 0.8923619989218423,
+    "objective_misses": 1519,
+    "recall": 0.9864787373958791,
+    "client_limited": false,
+    "backlog_10s": [
+      12,
+      5,
+      10,
+      24,
+      42,
+      14
+    ],
+    "backlog_growth": false,
+    "passed": false
+  },
+  "expensive": null,
+  "vector_latency_mean_ms": 0.6304523125944507,
+  "reduce_latency_mean_ms": 0.1924437011004742,
+  "worker_diagnostics": {
+    "worker-a": {
+      "cpu_seconds": 105.48999999999978,
+      "segment_searches": 83506.0,
+      "vector_latency_mean_ms": 0.6391984871026882,
+      "reduce_latency_mean_ms": 0.19432773692889202,
+      "resident_bytes": 750297088.0
+    },
+    "worker-b": {
+      "cpu_seconds": 105.21999999999935,
+      "segment_searches": 84952.0,
+      "vector_latency_mean_ms": 0.6218550100178794,
+      "reduce_latency_mean_ms": 0.19059173415575414,
+      "resident_bytes": 749789184.0
+    }
+  },
+  "placement_after": {
+    "groups": [
+      [
+        5,
+        6
+      ]
+    ],
+    "segments": {
+      "471132858200593978": {
+        "rows": 500000,
+        "nodes": [
+          5
+        ]
+      },
+      "471132858201494267": {
+        "rows": 500000,
+        "nodes": [
+          6
+        ]
+      }
+    },
+    "rows_by_node": {
+      "5": 500000,
+      "6": 500000
+    }
+  }
+}

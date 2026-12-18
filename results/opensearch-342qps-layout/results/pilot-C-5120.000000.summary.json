@@ -1,0 +1,107 @@
+{
+  "n": 307460,
+  "successful": 145788,
+  "offered_qps": 5124.333333333333,
+  "completed_qps": 2429.8,
+  "errors": 161672,
+  "error_fraction": 0.5258310024068171,
+  "all_p99_censored": true,
+  "all_p99_ms": null,
+  "p50_ms": 23.188682999716548,
+  "p95_ms": 28.161652000562754,
+  "p99_ms": 38.236030000007304,
+  "service_p99_ms": 38.058570000430336,
+  "dispatch_p99_ms": 0.880407999829913,
+  "objective_misses": 169567,
+  "recall": 0.9858445139517655,
+  "client_limited": true,
+  "backlog_10s": [
+    117,
+    116,
+    113,
+    0,
+    0,
+    0
+  ],
+  "backlog_growth": false,
+  "passed": false,
+  "rate": 5120.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": "over 5% errors in the last 30 seconds",
+  "paired_cheap": {
+    "n": 292087,
+    "successful": 138470,
+    "offered_qps": 4868.116666666667,
+    "completed_qps": 2307.8333333333335,
+    "errors": 153617,
+    "error_fraction": 0.5259289184386844,
+    "all_p99_censored": true,
+    "all_p99_ms": null,
+    "p50_ms": 23.189958999864757,
+    "p95_ms": 28.160363000097277,
+    "p99_ms": 38.20876700046938,
+    "service_p99_ms": 38.05199900034495,
+    "dispatch_p99_ms": 0.8817569996608654,
+    "objective_misses": 161117,
+    "recall": 0.985851086878024,
+    "client_limited": true,
+    "backlog_10s": [
+      108,
+      106,
+      105,
+      0,
+      0,
+      0
+    ],
+    "backlog_growth": false,
+    "passed": false
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 0.8145389195269844,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.8113847823260674,
+  "arm": "C",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      },
+      {
+        "shard": "0",
+        "prirep": "r",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-b"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "F4AUj1s3TJuYzl5JbpSR0A",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ],
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

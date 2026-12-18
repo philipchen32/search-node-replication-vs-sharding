@@ -1,0 +1,460 @@
+{
+  "Resources": {
+    "Key": {
+      "Type": "AWS::EC2::KeyPair",
+      "Properties": {
+        "KeyName": {
+          "Fn::Sub": "${AWS::StackName}-ssh"
+        },
+        "PublicKeyMaterial": {
+          "Ref": "SSHPublicKey"
+        }
+      }
+    },
+    "Security": {
+      "Type": "AWS::EC2::SecurityGroup",
+      "Properties": {
+        "VpcId": {
+          "Ref": "VPC"
+        },
+        "GroupDescription": "Private article benchmark role traffic and restricted SSH",
+        "SecurityGroupIngress": [
+          {
+            "IpProtocol": "tcp",
+            "FromPort": 22,
+            "ToPort": 22,
+            "CidrIp": {
+              "Ref": "SSHSourceCidr"
+            }
+          }
+        ]
+      }
+    },
+    "Internal": {
+      "Type": "AWS::EC2::SecurityGroupIngress",
+      "Properties": {
+        "IpProtocol": "-1",
+        "GroupId": {
+          "Ref": "Security"
+        },
+        "SourceSecurityGroupId": {
+          "Ref": "Security"
+        }
+      }
+    },
+    "WorkerA": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-WorkerA"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    },
+    "WorkerB": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-WorkerB"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    },
+    "Support": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-Support"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    },
+    "Streaming": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-Streaming"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    },
+    "Generator": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-Generator"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    },
+    "Proxy": {
+      "Type": "AWS::EC2::Instance",
+      "Properties": {
+        "ImageId": {
+          "Ref": "AmiId"
+        },
+        "InstanceType": "m7i-flex.large",
+        "SubnetId": {
+          "Ref": "Subnet"
+        },
+        "SecurityGroupIds": [
+          {
+            "Ref": "Security"
+          }
+        ],
+        "KeyName": {
+          "Ref": "Key"
+        },
+        "MetadataOptions": {
+          "HttpTokens": "required"
+        },
+        "InstanceInitiatedShutdownBehavior": "terminate",
+        "UserData": "IyEvYmluL2Jhc2gKc2V0IC1ldQpzaHV0ZG93biAtaCArMzYwCmRuZiBpbnN0YWxsIC15IGRvY2tlciBweXRob24zLjEzIHB5dGhvbjMuMTMtcGlwCnN5c3RlbWN0bCBlbmFibGUgLS1ub3cgZG9ja2VyCnVzZXJtb2QgLWFHIGRvY2tlciBlYzItdXNlcgp0b3VjaCAvdmFyL3RtcC9hcnRpY2xlLXJlYWR5Cg==",
+        "BlockDeviceMappings": [
+          {
+            "DeviceName": "/dev/xvda",
+            "Ebs": {
+              "VolumeType": "gp3",
+              "VolumeSize": 40,
+              "DeleteOnTermination": true
+            }
+          }
+        ],
+        "Tags": [
+          {
+            "Key": "Name",
+            "Value": {
+              "Fn::Sub": "${AWS::StackName}-Proxy"
+            }
+          },
+          {
+            "Key": "Benchmark",
+            "Value": {
+              "Ref": "AWS::StackName"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "WorkerAPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "WorkerA",
+          "PublicIp"
+        ]
+      }
+    },
+    "WorkerAPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "WorkerA",
+          "PrivateIp"
+        ]
+      }
+    },
+    "WorkerBPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "WorkerB",
+          "PublicIp"
+        ]
+      }
+    },
+    "WorkerBPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "WorkerB",
+          "PrivateIp"
+        ]
+      }
+    },
+    "SupportPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Support",
+          "PublicIp"
+        ]
+      }
+    },
+    "SupportPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Support",
+          "PrivateIp"
+        ]
+      }
+    },
+    "StreamingPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Streaming",
+          "PublicIp"
+        ]
+      }
+    },
+    "StreamingPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Streaming",
+          "PrivateIp"
+        ]
+      }
+    },
+    "GeneratorPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Generator",
+          "PublicIp"
+        ]
+      }
+    },
+    "GeneratorPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Generator",
+          "PrivateIp"
+        ]
+      }
+    },
+    "ProxyPublic": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Proxy",
+          "PublicIp"
+        ]
+      }
+    },
+    "ProxyPrivate": {
+      "Value": {
+        "Fn::GetAtt": [
+          "Proxy",
+          "PrivateIp"
+        ]
+      }
+    }
+  },
+  "Parameters": {
+    "SSHPublicKey": {
+      "Type": "String",
+      "Description": "Operator public key for this disposable lab"
+    },
+    "SSHSourceCidr": {
+      "Type": "String",
+      "AllowedPattern": "[0-9.]+/32"
+    },
+    "VPC": {
+      "Type": "AWS::EC2::VPC::Id"
+    },
+    "Subnet": {
+      "Type": "AWS::EC2::Subnet::Id"
+    },
+    "AmiId": {
+      "Type": "AWS::EC2::Image::Id",
+      "Default": "ami-0e46f1bab509edbe1",
+      "Description": "Amazon Linux 2023 x86_64 AMI ID (default is us-east-2)"
+    }
+  },
+  "Description": "Recorded experimental infrastructure with operator-specific inputs parameterized. Use a public subnet in us-east-2 with assignment of IPv4 addresses enabled."
+}

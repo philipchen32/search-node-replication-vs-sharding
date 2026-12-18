@@ -1,0 +1,23 @@
+{
+  "objective_ms": 28.0,
+  "capacities": {
+    "A": {
+      "passed": 1920.0,
+      "failed": null,
+      "generator_limited_above": 2080.0,
+      "boundary_verified": false
+    },
+    "B": {
+      "passed": 1520.0,
+      "failed": 1600.0,
+      "generator_limited_above": 1920.0,
+      "boundary_verified": true
+    },
+    "C": {
+      "passed": 3040.0,
+      "failed": null,
+      "generator_limited_above": 3200.0,
+      "boundary_verified": false
+    }
+  }
+}

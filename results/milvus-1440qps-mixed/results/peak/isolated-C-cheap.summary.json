@@ -1,0 +1,32 @@
+{
+  "label": "isolated-C-cheap",
+  "collection": "article_search_node",
+  "arm": "C",
+  "ef": 95,
+  "n": 1000,
+  "successful": 1000,
+  "errors": 0,
+  "p50_ms": 4.079063999597565,
+  "p95_ms": 4.704543000116246,
+  "p99_ms": 5.00425900099799,
+  "recall": 0.9857,
+  "worker_cpu_ms_per_success": 2.25,
+  "vector_latency_mean_ms": 0.5217972287762125,
+  "reduce_latency_mean_ms": 0.26457042957039234,
+  "workers": {
+    "worker-a": {
+      "cpu_seconds": 1.1000000000003638,
+      "segment_searches": 479.0,
+      "vector_latency_mean_ms": 0.528015417542643,
+      "reduce_latency_mean_ms": 0.27336116910193675,
+      "resident_bytes": 1097842688.0
+    },
+    "worker-b": {
+      "cpu_seconds": 1.1499999999996362,
+      "segment_searches": 522.0,
+      "vector_latency_mean_ms": 0.5160912662874765,
+      "reduce_latency_mean_ms": 0.25650383141788324,
+      "resident_bytes": 1070059520.0
+    }
+  }
+}

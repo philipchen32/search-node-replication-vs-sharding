@@ -1,0 +1,20 @@
+{
+  "shards": [
+    {
+      "shard": "0",
+      "prirep": "p",
+      "state": "STARTED",
+      "docs": "1000000",
+      "node": "worker-a"
+    }
+  ],
+  "searchable_segments": [
+    [
+      "TVoVROjKTDe8Fup43Lsg3A",
+      "0",
+      "_6",
+      1000000,
+      1187666169
+    ]
+  ]
+}

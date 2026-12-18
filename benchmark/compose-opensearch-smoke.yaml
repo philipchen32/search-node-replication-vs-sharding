@@ -1,0 +1,42 @@
+name: search-node-article-opensearch-smoke
+x-environment: &environment
+  cluster.name: replica-burst
+  discovery.seed_hosts: coordinator
+  cluster.initial_cluster_manager_nodes: coordinator
+  bootstrap.memory_lock: 'false'
+  DISABLE_INSTALL_DEMO_CONFIG: 'true'
+  DISABLE_SECURITY_PLUGIN: 'true'
+x-node: &node
+  image: opensearchproject/opensearch:3.6.0@sha256:b5dd1512af2a99748c942cfbbd7f32162623336b210667d0fc6333c6321f171d
+  cpus: 2
+  mem_limit: 2g
+services:
+  coordinator:
+    <<: *node
+    environment:
+      <<: *environment
+      node.name: coordinator
+      node.roles: cluster_manager
+      OPENSEARCH_JAVA_OPTS: -Xms768m -Xmx768m
+    ports: ['127.0.0.1:19238:9200']
+    volumes: [coordinator:/usr/share/opensearch/data]
+  worker-a:
+    <<: *node
+    environment:
+      <<: *environment
+      node.name: worker-a
+      node.roles: data
+      OPENSEARCH_JAVA_OPTS: -Xms1g -Xmx1g
+    volumes: [worker-a:/usr/share/opensearch/data]
+  worker-b:
+    <<: *node
+    environment:
+      <<: *environment
+      node.name: worker-b
+      node.roles: data
+      OPENSEARCH_JAVA_OPTS: -Xms1g -Xmx1g
+    volumes: [worker-b:/usr/share/opensearch/data]
+volumes:
+  coordinator:
+  worker-a:
+  worker-b:

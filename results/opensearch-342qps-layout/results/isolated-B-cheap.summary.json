@@ -1,0 +1,64 @@
+{
+  "n": 10000,
+  "successful": 10000,
+  "offered_qps": 363.2643765292004,
+  "completed_qps": 363.2643765292004,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 3.768329000195081,
+  "p50_ms": 2.672999999958847,
+  "p95_ms": 3.386044000308175,
+  "p99_ms": 3.768329000195081,
+  "service_p99_ms": 3.7676799997825583,
+  "dispatch_p99_ms": 0.000934000127017498,
+  "objective_misses": 0,
+  "recall": 0.98383,
+  "client_limited": false,
+  "backlog_10s": [
+    1,
+    1
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "kind": "cheap",
+  "ef": 64,
+  "seconds": 27.528160332000425,
+  "worker_cpu_ms_per_success": 1.6310000000000058,
+  "worker_cpu_idle_adjusted_ms_per_success": 1.5897171209620071,
+  "arm": "B",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "499826",
+        "node": "worker-b"
+      },
+      {
+        "shard": "1",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "500174",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "F4AUj1s3TJuYzl5JbpSR0A",
+        "0",
+        "_3",
+        499826,
+        593636597
+      ],
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "1",
+        "_3",
+        500174,
+        594054089
+      ]
+    ]
+  }
+}

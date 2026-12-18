@@ -1,0 +1,93 @@
+{
+  "n": 38396,
+  "successful": 38396,
+  "offered_qps": 639.9333333333333,
+  "completed_qps": 639.9,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 4.157377999945311,
+  "p50_ms": 2.1785360004287213,
+  "p95_ms": 3.3351460001540545,
+  "p99_ms": 4.157377999945311,
+  "service_p99_ms": 3.665176999675168,
+  "dispatch_p99_ms": 0.90008699999089,
+  "objective_misses": 15,
+  "recall": 0.9858657151786645,
+  "client_limited": false,
+  "backlog_10s": [
+    1,
+    0,
+    2,
+    2,
+    0,
+    2
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "rate": 640.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 36477,
+    "successful": 36477,
+    "offered_qps": 607.95,
+    "completed_qps": 607.9166666666666,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 4.15729399992415,
+    "p50_ms": 2.1784699997624557,
+    "p95_ms": 3.3315840000796015,
+    "p99_ms": 4.15729399992415,
+    "service_p99_ms": 3.667256999960955,
+    "dispatch_p99_ms": 0.8989800003291748,
+    "objective_misses": 14,
+    "recall": 0.9857965293198454,
+    "client_limited": false,
+    "backlog_10s": [
+      1,
+      0,
+      2,
+      2,
+      0,
+      2
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 0.8612876341285564,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.8316627312198426,
+  "arm": "A",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+dataCoord:
+  segment:
+    maxSize: 2048
+    sealProportion: 0.9

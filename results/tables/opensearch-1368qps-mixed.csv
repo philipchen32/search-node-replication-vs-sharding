@@ -1,0 +1,4 @@
+engine,arm,offered_qps,blocks,cheap_ef,expensive_ef,cheap_only_p99_ms,mixed_cheap95_p99_ms,slowdown_ratio,expensive_p99_ms,worker_cpu_cheap_ms,worker_cpu_mixed_ms,cheap_recall,expensive_recall,passed_cheap_blocks,passed_mixed_blocks,total_errors
+opensearch,A,1368,3,96,1536,9.52,42.95,4.72,57.02,0.95,1.21,0.98602,0.9993,3,0,0
+opensearch,B,1368,3,64,1024,15.18,35.14,2.16,43.11,1.63,1.93,0.98394,0.9993,3,0,0
+opensearch,C,1368,3,96,1536,3.73,4.59,1.21,12.43,0.97,1.2,0.98602,0.9993,3,3,0

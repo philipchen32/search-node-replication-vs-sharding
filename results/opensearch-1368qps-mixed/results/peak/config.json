@@ -1,0 +1,16 @@
+{
+  "arms": {
+    "A": {
+      "cheap": 96,
+      "expensive": 1536
+    },
+    "B": {
+      "cheap": 64,
+      "expensive": 1024
+    },
+    "C": {
+      "cheap": 96,
+      "expensive": 1536
+    }
+  }
+}

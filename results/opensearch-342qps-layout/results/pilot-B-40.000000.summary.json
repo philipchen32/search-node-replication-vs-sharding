@@ -1,0 +1,107 @@
+{
+  "n": 2380,
+  "successful": 2380,
+  "offered_qps": 39.666666666666664,
+  "completed_qps": 39.666666666666664,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 5.427301999588963,
+  "p50_ms": 4.030938999676437,
+  "p95_ms": 4.969762000655464,
+  "p99_ms": 5.427301999588963,
+  "service_p99_ms": 4.74186599967652,
+  "dispatch_p99_ms": 0.9906539999064989,
+  "objective_misses": 0,
+  "recall": 0.9843277310924369,
+  "client_limited": false,
+  "backlog_10s": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "rate": 40.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 64,
+    "expensive": 1024
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 2261,
+    "successful": 2261,
+    "offered_qps": 37.68333333333333,
+    "completed_qps": 37.68333333333333,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 5.419995000011113,
+    "p50_ms": 4.03307600026892,
+    "p95_ms": 4.975897999429435,
+    "p99_ms": 5.419995000011113,
+    "service_p99_ms": 4.74186599967652,
+    "dispatch_p99_ms": 0.9822740003073704,
+    "objective_misses": 0,
+    "recall": 0.9842105263157895,
+    "client_limited": false,
+    "backlog_10s": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 2.802521008403392,
+  "worker_cpu_idle_adjusted_ms_per_success": 2.4233653456505513,
+  "arm": "B",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "499826",
+        "node": "worker-b"
+      },
+      {
+        "shard": "1",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "500174",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "F4AUj1s3TJuYzl5JbpSR0A",
+        "0",
+        "_3",
+        499826,
+        593636597
+      ],
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "1",
+        "_3",
+        500174,
+        594054089
+      ]
+    ]
+  }
+}

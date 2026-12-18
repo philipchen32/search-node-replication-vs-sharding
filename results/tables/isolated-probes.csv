@@ -1,0 +1,13 @@
+engine,kind,arm,ef,n,p50_ms,p99_ms,worker_cpu_ms,recall
+milvus,cheap,A,95,1000,3.86,5.4,2.17,0.9857
+milvus,cheap,B,67,1000,4.35,5.05,3.72,0.9862
+milvus,cheap,C,95,1000,4.08,5.0,2.25,0.9857
+milvus,expensive,A,1520,500,8.2,9.67,5.9,0.999
+milvus,expensive,B,1072,500,6.71,7.89,8.34,0.9992
+milvus,expensive,C,1520,500,7.89,9.48,5.9,0.999
+opensearch,cheap,A,96,10000,2.21,2.93,0.78,0.98599
+opensearch,cheap,B,64,10000,2.67,3.77,1.63,0.98383
+opensearch,cheap,C,96,10000,2.38,3.19,0.9,0.98599
+opensearch,expensive,A,1536,1000,6.26,7.57,4.37,0.9994
+opensearch,expensive,B,1024,1000,5.41,6.65,5.63,0.9994
+opensearch,expensive,C,1536,1000,6.84,8.26,4.86,0.9994

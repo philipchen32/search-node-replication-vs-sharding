@@ -1,0 +1,18 @@
+# SHA-256 digests of deterministic (request_id, query_id, offset, expensive) arrival traces
+# Verifies identical workload streams across A/B/C within each paired 5-minute block.
+
+[Milvus 1,440 QPS mixed-traffic 3 blocks: A == B == C]
+milvus-1440-block-1-cheap  A==B==C  30de2eb3ac5cecdae6be16ec922fdd92969f8b3d686404dd43dd908252224399
+milvus-1440-block-1-mixed  A==B==C  678f3da22f29bfcf51b0e76d8ef239928641b1c8c81b7d5120698c13e30056e8
+milvus-1440-block-2-cheap  A==B==C  13974c0d9deb482e1d32cf385d021578cc9b50c4347be0e538e6367d1c8345bf
+milvus-1440-block-2-mixed  A==B==C  63425edc406ab117d8bd1d4fa419085077be0f138bfbbf6c65c1536b937d088c
+milvus-1440-block-3-cheap  A==B==C  9575b5a076522eb226a272532ac7eac804f993f3198f5544b0c2b31824cc3251
+milvus-1440-block-3-mixed  A==B==C  7c75a2fed7d0fb40419d371438c9e90863395c284bc509a2bf6ba41bdad25fb0
+
+[OpenSearch 1,368 QPS mixed-traffic 3 blocks: A == B == C]
+opensearch-1368-block-1-cheap  A==B==C  efe7c6cf761008f786fa841838e15c7cb2ebd0a1c0bfb0e4cd61aa567826ef8f
+opensearch-1368-block-1-mixed  A==B==C  763931053ba19bf87a9be766c6cb855a6a122f360c678d6c6d5aa213b12912c8
+opensearch-1368-block-2-cheap  A==B==C  9818662bd864262a03b6e9531634bd96eb61bc9b3bbe00287519667f661575d8
+opensearch-1368-block-2-mixed  A==B==C  37fdfff05f22d523296130f7fe371399346d4f7e9a9d297ccf55f15776fd11ab
+opensearch-1368-block-3-cheap  A==B==C  5b01ec22a3ba2d50e986dd1eef354e8b25dec6d133f8af8e491f37033e1c8987
+opensearch-1368-block-3-mixed  A==B==C  5b7a5b7f4048850c72c52d612fbd21aa8a4d7d4e01fda39eb9da8bbe97d45357

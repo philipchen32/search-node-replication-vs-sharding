@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/
+*.tmp
+*.csv.gz
+benchmark/milvus-driver-bin
+benchmark/opensearch-driver

@@ -1,0 +1,142 @@
+{
+  "n": 61559,
+  "successful": 61559,
+  "offered_qps": 341.99444444444447,
+  "completed_qps": 341.9888888888889,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 8.055971000430873,
+  "p50_ms": 3.3479310004622675,
+  "p95_ms": 5.002802001399687,
+  "p99_ms": 8.055971000430873,
+  "service_p99_ms": 7.625024001754355,
+  "dispatch_p99_ms": 0.9267820023524109,
+  "objective_misses": 3,
+  "recall": 0.9864682662161504,
+  "client_limited": false,
+  "backlog_10s": [
+    4,
+    2,
+    0,
+    1,
+    1,
+    4,
+    0,
+    0,
+    2,
+    1,
+    3,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "worker_cpu_ms_per_success": 2.596046069624254,
+  "collection": "article_search_node_split",
+  "arm": "B",
+  "rate": 342,
+  "seconds": 180,
+  "seed": 1002,
+  "mode": "cheap",
+  "objective_ms": 28,
+  "generator_max_inflight": 512,
+  "driver": "native-go-grpc",
+  "conns": 8,
+  "metrics_polling": "start-end-only",
+  "efforts": {
+    "cheap": 67,
+    "expensive": 1072
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 58482,
+    "successful": 58482,
+    "offered_qps": 324.9,
+    "completed_qps": 324.9,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 8.071771000686567,
+    "p50_ms": 3.3498000011604745,
+    "p95_ms": 5.00659700264805,
+    "p99_ms": 8.071771000686567,
+    "service_p99_ms": 7.6679260018863715,
+    "dispatch_p99_ms": 0.9266199995181523,
+    "objective_misses": 3,
+    "recall": 0.9864710509216511,
+    "client_limited": false,
+    "backlog_10s": [
+      4,
+      2,
+      0,
+      1,
+      1,
+      4,
+      0,
+      0,
+      2,
+      1,
+      3,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      0
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "vector_latency_mean_ms": 0.4289034635047391,
+  "reduce_latency_mean_ms": 0.18232980881951838,
+  "worker_diagnostics": {
+    "worker-a": {
+      "cpu_seconds": 71.56999999999971,
+      "segment_searches": 60661.0,
+      "vector_latency_mean_ms": 0.3906674940420689,
+      "reduce_latency_mean_ms": 0.16318044542794855,
+      "resident_bytes": 749137920.0
+    },
+    "worker-b": {
+      "cpu_seconds": 88.23999999999978,
+      "segment_searches": 60585.0,
+      "vector_latency_mean_ms": 0.4671873975408048,
+      "reduce_latency_mean_ms": 0.20150319386030435,
+      "resident_bytes": 746991616.0
+    }
+  },
+  "placement_after": {
+    "groups": [
+      [
+        5,
+        6
+      ]
+    ],
+    "segments": {
+      "471132858200593978": {
+        "rows": 500000,
+        "nodes": [
+          5
+        ]
+      },
+      "471132858201494267": {
+        "rows": 500000,
+        "nodes": [
+          6
+        ]
+      }
+    },
+    "rows_by_node": {
+      "5": 500000,
+      "6": 500000
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "shards": [
+    {
+      "shard": "0",
+      "prirep": "p",
+      "state": "STARTED",
+      "docs": "499826",
+      "node": "worker-b"
+    },
+    {
+      "shard": "1",
+      "prirep": "p",
+      "state": "STARTED",
+      "docs": "500174",
+      "node": "worker-a"
+    }
+  ],
+  "searchable_segments": [
+    [
+      "P2jfsP23SbeWVokl5kEv8g",
+      "0",
+      "_3",
+      499826,
+      593636967
+    ],
+    [
+      "TVoVROjKTDe8Fup43Lsg3A",
+      "1",
+      "_3",
+      500174,
+      594053990
+    ]
+  ]
+}

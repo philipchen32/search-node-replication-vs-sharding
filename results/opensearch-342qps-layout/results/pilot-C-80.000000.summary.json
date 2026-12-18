@@ -1,0 +1,107 @@
+{
+  "n": 4809,
+  "successful": 4809,
+  "offered_qps": 80.15,
+  "completed_qps": 80.15,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 4.407221000292338,
+  "p50_ms": 3.2535630007259897,
+  "p95_ms": 4.082401000232494,
+  "p99_ms": 4.407221000292338,
+  "service_p99_ms": 3.7052690004202304,
+  "dispatch_p99_ms": 0.9488850000707316,
+  "objective_misses": 0,
+  "recall": 0.9854439592430859,
+  "client_limited": false,
+  "backlog_10s": [
+    0,
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "rate": 80.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 4569,
+    "successful": 4569,
+    "offered_qps": 76.15,
+    "completed_qps": 76.15,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 4.408274000525125,
+    "p50_ms": 3.2542489998377278,
+    "p95_ms": 4.084508000232745,
+    "p99_ms": 4.408274000525125,
+    "service_p99_ms": 3.711428000315209,
+    "dispatch_p99_ms": 0.9488850000707316,
+    "objective_misses": 0,
+    "recall": 0.985314073101335,
+    "client_limited": false,
+    "backlog_10s": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 1.3745061343313938,
+  "worker_cpu_idle_adjusted_ms_per_success": 1.2032583675106845,
+  "arm": "C",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      },
+      {
+        "shard": "0",
+        "prirep": "r",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-b"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "F4AUj1s3TJuYzl5JbpSR0A",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ],
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

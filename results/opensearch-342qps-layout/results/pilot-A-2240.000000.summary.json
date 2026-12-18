@@ -1,0 +1,93 @@
+{
+  "n": 134502,
+  "successful": 134259,
+  "offered_qps": 2241.7,
+  "completed_qps": 2237.4666666666667,
+  "errors": 243,
+  "error_fraction": 0.0018066645849132354,
+  "all_p99_censored": false,
+  "all_p99_ms": 58.75562800019907,
+  "p50_ms": 4.070885999681195,
+  "p95_ms": 14.525433000017074,
+  "p99_ms": 57.646960000056424,
+  "service_p99_ms": 57.36883099962142,
+  "dispatch_p99_ms": 0.8936909998737974,
+  "objective_misses": 4703,
+  "recall": 0.9858385657572305,
+  "client_limited": true,
+  "backlog_10s": [
+    12,
+    3,
+    11,
+    12,
+    10,
+    11
+  ],
+  "backlog_growth": false,
+  "passed": false,
+  "rate": 2240.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 127777,
+    "successful": 127547,
+    "offered_qps": 2129.616666666667,
+    "completed_qps": 2125.633333333333,
+    "errors": 230,
+    "error_fraction": 0.0018000109565884314,
+    "all_p99_censored": false,
+    "all_p99_ms": 58.7302400003864,
+    "p50_ms": 4.0721730001678225,
+    "p95_ms": 14.496260999749211,
+    "p99_ms": 57.65024100037408,
+    "service_p99_ms": 57.36883099962142,
+    "dispatch_p99_ms": 0.893688000360271,
+    "objective_misses": 4467,
+    "recall": 0.9858844190768894,
+    "client_limited": true,
+    "backlog_10s": [
+      9,
+      3,
+      11,
+      12,
+      10,
+      9
+    ],
+    "backlog_growth": false,
+    "passed": false
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 0.8000953381151353,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.7913776616501496,
+  "arm": "A",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

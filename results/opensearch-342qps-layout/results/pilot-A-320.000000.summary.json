@@ -1,0 +1,93 @@
+{
+  "n": 19138,
+  "successful": 19138,
+  "offered_qps": 318.96666666666664,
+  "completed_qps": 318.95,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 4.061253000145371,
+  "p50_ms": 2.439591999973345,
+  "p95_ms": 3.5264610000922403,
+  "p99_ms": 4.061253000145371,
+  "service_p99_ms": 3.4746850001283747,
+  "dispatch_p99_ms": 0.9120519998759846,
+  "objective_misses": 3,
+  "recall": 0.9859232939701119,
+  "client_limited": false,
+  "backlog_10s": [
+    1,
+    1,
+    1,
+    0,
+    2,
+    1
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "rate": 320.0,
+  "seconds": 60,
+  "seed": 831,
+  "mode": "cheap",
+  "objective_ms": 28.0,
+  "generator_max_inflight": 128,
+  "prebuilt_http_json": true,
+  "native_http_driver": true,
+  "efforts": {
+    "cheap": 96,
+    "expensive": 1536
+  },
+  "abort": null,
+  "paired_cheap": {
+    "n": 18182,
+    "successful": 18182,
+    "offered_qps": 303.03333333333336,
+    "completed_qps": 303.01666666666665,
+    "errors": 0,
+    "error_fraction": 0.0,
+    "all_p99_censored": false,
+    "all_p99_ms": 4.062846000124409,
+    "p50_ms": 2.4397960000897,
+    "p95_ms": 3.5241379996477917,
+    "p99_ms": 4.062846000124409,
+    "service_p99_ms": 3.470596999704867,
+    "dispatch_p99_ms": 0.9116060000451398,
+    "objective_misses": 3,
+    "recall": 0.985980640193598,
+    "client_limited": false,
+    "backlog_10s": [
+      1,
+      1,
+      1,
+      0,
+      2,
+      1
+    ],
+    "backlog_growth": false,
+    "passed": true
+  },
+  "expensive": null,
+  "worker_cpu_ms_per_success": 0.9232939701118174,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.8642324101826665,
+  "arm": "A",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

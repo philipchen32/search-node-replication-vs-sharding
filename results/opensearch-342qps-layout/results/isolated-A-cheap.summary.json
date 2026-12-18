@@ -1,0 +1,50 @@
+{
+  "n": 10000,
+  "successful": 10000,
+  "offered_qps": 444.91672566456106,
+  "completed_qps": 444.91672566456106,
+  "errors": 0,
+  "error_fraction": 0.0,
+  "all_p99_censored": false,
+  "all_p99_ms": 2.925229000084073,
+  "p50_ms": 2.2052909998819814,
+  "p95_ms": 2.6598300000841846,
+  "p99_ms": 2.925229000084073,
+  "service_p99_ms": 2.9246199999306555,
+  "dispatch_p99_ms": 0.000791999809734989,
+  "objective_misses": 0,
+  "recall": 0.9859900000000001,
+  "client_limited": false,
+  "backlog_10s": [
+    1,
+    1
+  ],
+  "backlog_growth": false,
+  "passed": true,
+  "kind": "cheap",
+  "ef": 96,
+  "seconds": 22.476116143000127,
+  "worker_cpu_ms_per_success": 0.7800000000000068,
+  "worker_cpu_idle_adjusted_ms_per_success": 0.7380576808149407,
+  "arm": "A",
+  "placement_after": {
+    "shards": [
+      {
+        "shard": "0",
+        "prirep": "p",
+        "state": "STARTED",
+        "docs": "1000000",
+        "node": "worker-a"
+      }
+    ],
+    "searchable_segments": [
+      [
+        "MUGJ-ESmTlCN0BgQ2Cn9tQ",
+        "0",
+        "_6",
+        1000000,
+        1187666173
+      ]
+    ]
+  }
+}

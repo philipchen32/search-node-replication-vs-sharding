@@ -1,0 +1,62 @@
+name: search-node-article-milvus-smoke
+x-milvus: &milvus
+  image: milvusdb/milvus:v3.0.5@sha256:b9b79b4a284b41cd12d60abc418310f84621fa4c977d409b38f501519a7ccf8a
+  user: "0:0"
+  security_opt: [seccomp:unconfined]
+  environment:
+    ETCD_ENDPOINTS: etcd:2379
+    MINIO_ADDRESS: minio:9000
+    MINIO_REGION: us-east-1
+    MQ_TYPE: woodpecker
+    WOODPECKER_STORAGE_TYPE: minio
+  depends_on:
+    etcd: {condition: service_healthy}
+    minio: {condition: service_healthy}
+services:
+  etcd:
+    image: quay.io/coreos/etcd:v3.5.25@sha256:52f17f7e56e4f7239f0320dbfcbcc24721163d7d78ae710b466af3254ccf6366
+    command: etcd -advertise-client-urls=http://etcd:2379 -listen-client-urls=http://0.0.0.0:2379 --data-dir=/etcd
+    volumes: [etcd:/etcd]
+    healthcheck:
+      test: [CMD, etcdctl, endpoint, health]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  minio:
+    image: milvusdb/minio:RELEASE.2024-12-18T13-15-44Z@sha256:1dce27c494a16bae114774f1cec295493f3613142713130c2d22dd5696be6ad3
+    command: minio server /data
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes: [minio:/data]
+    healthcheck:
+      test: [CMD, mc, ready, local]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  mixcoord:
+    <<: *milvus
+    command: [milvus, run, mixcoord]
+  datanode:
+    <<: *milvus
+    command: [milvus, run, datanode]
+  streamingnode:
+    <<: *milvus
+    command: [milvus, run, streamingnode]
+    scale: 2
+    cpus: 2
+    mem_limit: 1g
+  querynode:
+    <<: *milvus
+    command: [milvus, run, querynode]
+    cpus: 2
+    mem_limit: 2g
+    scale: 2
+    ports: ['127.0.0.1::9091']
+  proxy:
+    <<: *milvus
+    command: [milvus, run, proxy]
+    ports: ['127.0.0.1:19538:19530']
+volumes:
+  etcd:
+  minio:

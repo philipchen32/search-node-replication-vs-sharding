@@ -1,0 +1,32 @@
+{
+  "label": "isolated-A-expensive",
+  "collection": "article_search_node",
+  "arm": "A",
+  "ef": 1520,
+  "n": 500,
+  "successful": 500,
+  "errors": 0,
+  "p50_ms": 8.198706000257516,
+  "p95_ms": 9.270275999369915,
+  "p99_ms": 9.668278000390274,
+  "recall": 0.999,
+  "worker_cpu_ms_per_success": 5.900000000000546,
+  "vector_latency_mean_ms": 3.6470271237547736,
+  "reduce_latency_mean_ms": 0.29051497005931887,
+  "workers": {
+    "worker-a": {
+      "cpu_seconds": 2.7899999999999636,
+      "segment_searches": 501.0,
+      "vector_latency_mean_ms": 3.6470271237547736,
+      "reduce_latency_mean_ms": 0.29051497005931887,
+      "resident_bytes": 1080184832.0
+    },
+    "worker-b": {
+      "cpu_seconds": 0.16000000000030923,
+      "segment_searches": 0.0,
+      "vector_latency_mean_ms": null,
+      "reduce_latency_mean_ms": null,
+      "resident_bytes": 402591744.0
+    }
+  }
+}

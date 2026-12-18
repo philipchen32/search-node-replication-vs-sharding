@@ -1,0 +1,25 @@
+{
+  "arms": {
+    "A": {
+      "collection": "article_search_node",
+      "segments": 1,
+      "cheap": 95,
+      "expensive": 1520,
+      "cal_recall": 0.98525
+    },
+    "B": {
+      "collection": "article_search_node_split",
+      "segments": 2,
+      "cheap": 67,
+      "expensive": 1072,
+      "cal_recall": 0.9851
+    },
+    "C": {
+      "collection": "article_search_node",
+      "segments": 1,
+      "cheap": 95,
+      "expensive": 1520,
+      "cal_recall": 0.98525
+    }
+  }
+}
